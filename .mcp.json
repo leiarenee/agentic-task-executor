@@ -3,7 +3,7 @@
       "libra-mcp-server": {
         "command": "node",
         "args": [
-          "/Users/volkanbilici/dev/libra/packages/libra-mcp-server/dist/server.js"
+          "/Users/leia/workspaces/llm/agentic-task-executor/packages/libra-mcp-server/dist/server.js"
         ],
         "env": {}
       }

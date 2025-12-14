@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__libra-mcp-server__start_service",
+      "mcp__libra-mcp-server__get_service_logs",
+      "Bash(lsof:*)",
+      "Bash(xargs kill -9)",
+      "mcp__libra-mcp-server__restart_service",
+      "mcp__libra-mcp-server__stop_service"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "libra-mcp-server"
+  ]
+}
